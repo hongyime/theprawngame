@@ -39,7 +39,7 @@ dist-ssr
 test-results/
 playwright-report/
 
-# AI / editor dot directories (managed via sourcerepo)
+# AI / editor dot directories (managed via theprawnsource)
 .*
 !.github/
 !.agents/
@@ -73,4 +73,5 @@ playwright-report/
 skills/
 skills-lock.json
 docs/
-# End AI / editor dot directories (managed via sourcerepo)
+# End AI / editor dot directories (managed via theprawnsource)
+lefthook-local.yml
